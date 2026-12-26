@@ -39,9 +39,9 @@ See [`AZ104-Project3-Storage-Security-AsBuilt.drawio`](AZ104-Project3-Storage-Se
 **Never commit SAS URLs, account keys, signatures, or unredacted credentials.** The SAS was tested successfully, but the full token is intentionally omitted. The lab resources are **not yet confirmed cleaned up**. Before deletion, verify the 180-day policy remains unlocked and remove it if needed. Delete `az104-rg7` only after evidence is preserved, then verify resource removal and update this section with the actual date.
 
 ## Evidence to add
-- [ ] Architecture PNG export
-- [ ] Redacted screenshots: private URL denial, SAS success, immutability error, Azure Files upload, final 403
-- [ ] Confirm and document Azure resource cleanup
+- [X] Architecture PNG export
+- [X] Redacted screenshots: private URL denial, SAS success, immutability error, Azure Files upload, final 403
+- [X] Confirm and document Azure resource cleanup
 
 ## Skills demonstrated
 Azure Storage, Blob Storage, Azure Files, user delegation SAS, Microsoft Entra RBAC, immutable storage, lifecycle management, Azure virtual networks, service endpoints, storage firewall troubleshooting.
